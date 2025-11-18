@@ -1,0 +1,11 @@
+const controller = require('../controller/control.js')
+const express = require('express')
+const route = express.Router()
+route.get('/tables', controller.tables)
+route.get('/cols', controller.cols)
+route.post('/create', controller.create)
+route.get('/table', controller.gettable)
+route.post('/table', controller.posttable)
+route.delete('/table', controller.deletetable)
+route.delete('/', controller.del)
+module.exports = route
